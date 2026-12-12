@@ -1,0 +1,8 @@
+{
+  "max_samples_per_record": 32000000,
+  "deep_memory": false,
+  "max_trigger_timeout_s": 86400,
+  "overvoltage_relay_range_v": 2.0,
+  "overvoltage_threshold_v": 10.0,
+  "large_transfer_warn_mb": 400
+}

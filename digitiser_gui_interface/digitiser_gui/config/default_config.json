@@ -1,0 +1,89 @@
+{
+  "format": "l4534a-daq-params",
+  "version": 1,
+  "config": {
+    "run_mode": "MAGNET SHOT",
+    "experiment": {
+      "experiment_name": "pulsed_magnet_transport",
+      "shot_id": 1,
+      "operator": "",
+      "sample_name": "",
+      "bank_voltage": "",
+      "notes": ""
+    },
+    "timing": {
+      "sample_rate": 20000000,
+      "duration_ms": 50.0,
+      "pre_trigger_pct": 20.0,
+      "holdoff_s": 0.0,
+      "delay_s": 0.0,
+      "num_records": 1
+    },
+    "trigger": {
+      "arm_source": "IMMediate",
+      "arm_timer_s": 0.0,
+      "trigger_source": "EXTernal",
+      "ext_slope": "POSitive",
+      "trigger_channel": 1,
+      "level_v": 1.0,
+      "channel_slope": "POSitive",
+      "hysteresis_pct": 2.0,
+      "timeout_s": 180.0
+    },
+    "channels": [
+      {
+        "number": 1,
+        "enabled": true,
+        "label": "dB/dt pickup",
+        "unit": "V",
+        "scale": 1.0,
+        "range_v": 256.0,
+        "coupling": "DC",
+        "filter_name": "LP_2_MHZ"
+      },
+      {
+        "number": 2,
+        "enabled": true,
+        "label": "Sample Vxx",
+        "unit": "V",
+        "scale": 1.0,
+        "range_v": 2.0,
+        "coupling": "DC",
+        "filter_name": "LP_2_MHZ"
+      },
+      {
+        "number": 3,
+        "enabled": true,
+        "label": "Sample Vxy",
+        "unit": "V",
+        "scale": 1.0,
+        "range_v": 2.0,
+        "coupling": "DC",
+        "filter_name": "LP_2_MHZ"
+      },
+      {
+        "number": 4,
+        "enabled": true,
+        "label": "Aux / current monitor",
+        "unit": "V",
+        "scale": 1.0,
+        "range_v": 16.0,
+        "coupling": "DC",
+        "filter_name": "LP_2_MHZ"
+      }
+    ],
+    "pickup": {
+      "enabled": false,
+      "channel": 1,
+      "na_m2": 0.0,
+      "polarity": 1
+    },
+    "transfer_format": "ADC16",
+    "save_dir": "data"
+  },
+  "instrument": {
+    "demo": true,
+    "visa_address": "",
+    "backend": null
+  }
+}

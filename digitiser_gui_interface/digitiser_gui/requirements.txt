@@ -1,0 +1,11 @@
+# GUI / numerics
+PySide6>=6.5
+pyqtgraph>=0.13
+numpy>=1.24
+# saving .h5 (optional until you save HDF5)
+h5py>=3.8
+# real hardware (not needed for demo mode). Also install a VISA library:
+#   Keysight IO Libraries Suite (recommended) or NI-VISA - or use pyvisa-py + pyusb for a pure-Python stack.
+pyvisa>=1.13
+# tests
+pytest>=7
